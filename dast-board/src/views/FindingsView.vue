@@ -1,15 +1,10 @@
 <template>
-  <div class="findings">
-    <h1>This is a findings page</h1>
+  <div style="padding: 16px;">
+    <h1>Find Item Table</h1>
+    <FindItemTable />
   </div>
 </template>
 
-<style>
-@media (min-width: 1024px) {
-  .about {
-    min-height: 100vh;
-    display: flex;
-    align-items: center;
-  }
-}
-</style>
+<script setup>
+import FindItemTable from '../components/FindingItem.vue'
+</script>
